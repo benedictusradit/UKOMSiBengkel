@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SI BENGKEL</string>
+    <string name="auth_tagline">Solusi servis kendaraan Anda</string>
+    <string name="auth_login_title">Selamat datang</string>
+    <string name="auth_login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="auth_register_title">Buat akun</string>
+    <string name="auth_register_subtitle">Daftar untuk mulai menggunakan aplikasi</string>
+    <string name="hint_name">Nama lengkap</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Nomor telepon</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Konfirmasi password</string>
+    <string name="auth_register_prompt">Belum punya akun? </string>
+    <string name="auth_register_action">Daftar sekarang</string>
+    <string name="auth_login_prompt">Sudah punya akun? </string>
+    <string name="auth_login_action">Masuk sekarang</string>
+    <string name="auth_or">atau</string>
+    <string name="auth_google_login">Lanjutkan dengan Google</string>
+    <string name="auth_google_register">Daftar dengan Google</string>
+    <string name="auth_google_cancelled">Login Google dibatalkan.</string>
+    <string name="auth_google_no_account">Tidak ada akun Google di perangkat ini.</string>
+    <string name="auth_google_failed">Login Google gagal. Coba lagi.</string>
+    <string name="auth_password_requirements">Minimal 8 karakter, mengandung huruf besar, huruf kecil, angka, dan simbol.</string>
+    <string name="auth_forgot_password">Lupa password?</string>
+    <string name="auth_forgot_password_title">Lupa Password</string>
+    <string name="auth_forgot_password_instruction">Masukkan email akun Anda. Kami akan mengirim kode untuk mengatur ulang password.</string>
+    <string name="auth_send_code">Kirim Kode</string>
+    <string name="auth_resend_code">Kirim Ulang Kode</string>
+    <string name="auth_reset_code_hint">Kode reset 6 digit</string>
+    <string name="auth_new_password">Password baru</string>
+    <string name="auth_confirm_new_password">Konfirmasi password baru</string>
+    <string name="auth_save_password">Simpan Password</string>
+    <string name="auth_invalid_email">Format email tidak valid.</string>
+    <string name="auth_invalid_code">Masukkan kode 6 digit.</string>
+    <string name="auth_password_mismatch">Konfirmasi password tidak sama.</string>
+    <string name="google_web_client_id">674351362448-ipq6jsa6rj5f666rp5rb1huu0441f7va.apps.googleusercontent.com</string>
+</resources>

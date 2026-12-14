@@ -1,0 +1,114 @@
+@baseUrl = http://10.0.2.2:8000/api
+@token =
+
+### Register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{"name":"Pelanggan Uji","email":"baru@sibengkel.test","phone":"08123456789","password":"password123","password_confirmation":"password123"}
+
+### Login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{"email":"uji@sibengkel.test","password":"d6a07583b8b64204a541491a2efec373"}
+
+### Me
+GET {{baseUrl}}/auth/me
+Authorization: Bearer {{token}}
+
+### Update profile
+PUT {{baseUrl}}/auth/profile
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"name":"Customer Uji","phone":"081234599999"}
+
+### Change password
+PUT {{baseUrl}}/auth/password
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"current_password":"d6a07583b8b64204a541491a2efec373","password":"PasswordBaru123!","password_confirmation":"PasswordBaru123!"}
+
+### Logout
+POST {{baseUrl}}/auth/logout
+Authorization: Bearer {{token}}
+
+### Public services
+GET {{baseUrl}}/services?kategori=motor
+
+### Public promos
+GET {{baseUrl}}/promos
+
+### Workshop
+GET {{baseUrl}}/workshop
+
+### Slots
+GET {{baseUrl}}/slots?tanggal=2026-11-25&kategori=motor
+
+### Vehicles
+GET {{baseUrl}}/vehicles
+Authorization: Bearer {{token}}
+
+### Add vehicle
+POST {{baseUrl}}/vehicles
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"brand":"Honda","model":"Vario","year":2024,"license_plate":"B 1234 XYZ","category":"motor","is_default":true}
+
+### Update vehicle
+PUT {{baseUrl}}/vehicles/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"brand":"Honda","model":"Vario 160","year":2024,"category":"motor","is_default":true}
+
+### Set default
+PATCH {{baseUrl}}/vehicles/1/default
+Authorization: Bearer {{token}}
+
+### Delete vehicle
+DELETE {{baseUrl}}/vehicles/1
+Authorization: Bearer {{token}}
+
+### Estimate
+POST {{baseUrl}}/bookings/estimate
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"vehicle_id":1,"service_id":1,"promo_code":"OLI20"}
+
+### Create booking
+POST {{baseUrl}}/bookings
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"vehicle_id":1,"service_id":1,"scheduled_date":"2026-11-25","scheduled_time":"08:00","notes":"Suara mesin kasar","promo_code":"OLI20"}
+
+### Booking list
+GET {{baseUrl}}/bookings?status=semua&per_page=10
+Authorization: Bearer {{token}}
+
+### Booking detail
+GET {{baseUrl}}/bookings/1
+Authorization: Bearer {{token}}
+
+### Cancel booking
+POST {{baseUrl}}/bookings/1/cancel
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"reason":"Ada jadwal lain"}
+
+### Review booking
+POST {{baseUrl}}/bookings/1/review
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"rating":5,"comment":"Pelayanan sangat baik"}
+
+### User stats
+GET {{baseUrl}}/stats
+Authorization: Bearer {{token}}

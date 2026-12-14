@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#111827</color>
+    <color name="surface">#1F2937</color>
+    <color name="surface_variant">#1F2937</color>
+    <color name="text_primary">#F9FAFB</color>
+    <color name="text_secondary">#D1D5DB</color>
+    <color name="text_on_dark_secondary">#D1D5DB</color>
+    <color name="on_surface">#F9FAFB</color>
+    <color name="on_surface_variant">#D1D5DB</color>
+    <color name="outline">#475569</color>
+    <color name="outline_variant">#475569</color>
+    <color name="booking_summary_border">#374151</color>
+    <color name="booking_summary_divider">#374151</color>
+    <color name="booking_accent">#FB923C</color>
+    <color name="booking_discount">#4ADE80</color>
+    <color name="profile_action_accent">#FB923C</color>
+    <color name="payment_warning_text">#FDE68A</color>
+    <color name="payment_warning_background">#78350F</color>
+    <color name="payment_success_text">#86EFAC</color>
+    <color name="payment_failure_text">#FCA5A5</color>
+    <color name="payment_selected_surface">#374151</color>
+    <color name="default_badge_text">#BBF7D0</color>
+    <color name="default_badge_background">#14532D</color>
+</resources>
